@@ -1,0 +1,51 @@
+{
+  "books": [
+    {
+      "id": "qWixqkeYZ_yEkjsdkzI1Q",
+      "title": "O Conde de Monte Cristo",
+      "author": "Martin Claret",
+      "isbn": "9788544001516",
+      "status": "available",
+      "loan": null
+    },
+    {
+      "id": "eR5DVA5eCkEmqvSR_T4u3",
+      "title": "O duque e Eu",
+      "author": "Julia Quinn",
+      "isbn": "9788580411461",
+      "status": "available",
+      "loan": null
+    },
+    {
+      "id": "UdSBaCsE85FtkOrjLRGTc",
+      "title": "Física Basica 3",
+      "author": "Nussenzveig",
+      "isbn": "",
+      "status": "loaned",
+      "loan": {
+        "borrowerName": "Daiane",
+        "loanDate": "2026-01-22"
+      }
+    },
+    {
+      "id": "ldo14POiB3atOSH1lkv5z",
+      "title": "Conceitos de física quântica",
+      "author": "Osvaldo Pessoa Jr",
+      "isbn": "9788588325173",
+      "status": "available",
+      "loan": null
+    },
+    {
+      "id": "_EUyDOoww9dmkUz2Nz1gP",
+      "title": "A casa dos espíritos",
+      "author": "Isabel Allende",
+      "isbn": "9786558381822",
+      "status": "loaned",
+      "loan": {
+        "borrowerName": "Sorriso",
+        "borrowerPhone": "87999234465",
+        "loanDate": "2026-02-13"
+      }
+    }
+  ]
+}
